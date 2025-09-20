@@ -1,0 +1,44 @@
+# .gitignore for AuthX RBAC Demo
+# Ignore build, dependency, and IDE files
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+
+# Node/Angular
+AuthX.Web/node_modules/
+AuthX.Web/dist/
+AuthX.Web/.angular/
+
+# SQLite DB
+*.db
+*.sqlite
+
+# Docker
+/data/
+
+# VS Code
+.vscode/
+
+# Secrets
+secrets.json
+appsettings.*.json
+!appsettings.json
+
+# Postman
+*.postman_collection.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+TestResults/
+
+# Others
+*.log
